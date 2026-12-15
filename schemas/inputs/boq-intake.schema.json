@@ -1,0 +1,106 @@
+{
+ "title": "Inputs of boq-intake",
+ "type": "object",
+ "properties": {
+  "allowance_pct": {
+   "type": "number"
+  },
+  "board": {
+   "type": "string"
+  },
+  "circuits": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "breaking_capacity_ka": {
+      "type": "number"
+     },
+     "device_kind": {
+      "type": "string"
+     },
+     "in_a": {
+      "type": "number"
+     },
+     "insulation": {
+      "type": "string"
+     },
+     "length_m": {
+      "type": "number"
+     },
+     "material": {
+      "type": "string"
+     },
+     "neutral_mm2": {
+      "type": "number"
+     },
+     "pe_mm2": {
+      "type": "number"
+     },
+     "phases": {
+      "type": "number"
+     },
+     "poles": {
+      "type": "number"
+     },
+     "s_mm2": {
+      "type": "number"
+     },
+     "tag": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "device_kind",
+     "in_a",
+     "insulation",
+     "material",
+     "pe_mm2",
+     "phases",
+     "poles",
+     "s_mm2",
+     "tag"
+    ]
+   }
+  },
+  "equipment": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "description": {
+      "type": "string"
+     },
+     "discipline": {
+      "type": "string"
+     },
+     "quantity": {
+      "type": "number"
+     },
+     "unit": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "description",
+     "discipline",
+     "quantity",
+     "unit"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "round_up_m": {
+   "type": "boolean"
+  }
+ },
+ "required": [
+  "allowance_pct",
+  "board",
+  "circuits",
+  "equipment",
+  "round_up_m"
+ ],
+ "additionalProperties": false
+}

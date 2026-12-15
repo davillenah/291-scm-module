@@ -1,0 +1,11 @@
+{
+ "id": "example-lv-board",
+ "discipline": "procurement",
+ "system_type": "industrial",
+ "modules": [
+  "boq-intake"
+ ],
+ "publish": {},
+ "synthetic_data": true,
+ "imports": []
+}

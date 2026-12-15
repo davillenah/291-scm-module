@@ -1,0 +1,37 @@
+{
+ "header": "| Ítem | Descripción | Unidad | Cantidad | Base del cómputo |",
+ "cable": "Cable de {material}, aislación {insulation}, {n} × {s} mm²",
+ "device": "Protección {kind}",
+ "unspecified": "sin especificar",
+ "materials": {
+  "copper": "cobre",
+  "aluminium": "aluminio"
+ },
+ "basis_cable": "suma de longitudes {net} m + {pct} % ({tags})",
+ "basis_device": "una por circuito ({tags})",
+ "basis_equipment": "contado por la disciplina {discipline}",
+ "round_up": {
+  "true": "y cada longitud se redondea al metro entero superior",
+  "false": "sin redondeo"
+ },
+ "matters": {
+  "issues": "Faltan datos para completar el cómputo: {items}.",
+  "lost": "Los circuitos {tags} no tienen ningún dato de su protección y no se contaron.",
+  "prices": "El cómputo es de cantidades: no incluye precios ni costos, y es un borrador hasta que lo revise el responsable de compras."
+ },
+ "poles": "{n} polos",
+ "missing": {
+  "in_a": "corriente asignada sin especificar",
+  "poles": "polos sin especificar",
+  "breaking_capacity_ka": "poder de corte sin especificar"
+ },
+ "fields": {
+  "material": "falta el material del cable",
+  "insulation": "falta la aislación del cable",
+  "length_m": "falta la longitud del cable (no se computó)",
+  "device_kind": "falta el tipo de protección",
+  "in_a": "falta la corriente asignada",
+  "poles": "faltan los polos",
+  "breaking_capacity_ka": "falta el poder de corte"
+ }
+}

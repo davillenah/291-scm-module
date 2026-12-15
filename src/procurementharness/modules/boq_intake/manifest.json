@@ -1,0 +1,15 @@
+{
+  "id": "boq-intake",
+  "version": "1.0.0",
+  "title": "Draft bill of quantities (SCM-CP-01)",
+  "question": "Which quantities of cable, protective devices and counted equipment does the bill of quantities hold, and which data are missing to complete it?",
+  "covers": "quantities only, no prices: cables grouped by specification with the declared allowance, one protective device per circuit, equipment lines counted by other disciplines",
+  "entry_point": "procurementharness.modules.boq_intake.module:BoqIntakeModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Computo", "SCM-CP-01_Computo_de_Materiales"],
+    "en": ["01_Bill_of_Quantities", "SCM-CP-01_Bill_of_Quantities"]
+  },
+  "requires": [],
+  "publishes": ["procurement.bill_of_quantities"]
+}

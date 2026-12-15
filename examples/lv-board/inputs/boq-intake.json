@@ -1,0 +1,14 @@
+{
+ "board": "TS-1",
+ "allowance_pct": 5,
+ "round_up_m": true,
+ "circuits": [
+  {"tag": "C1", "phases": 3, "s_mm2": 4, "neutral_mm2": 4, "pe_mm2": 4, "length_m": 32, "material": "copper", "insulation": "pvc", "device_kind": "mcb", "in_a": 25, "poles": 4, "breaking_capacity_ka": 6},
+  {"tag": "C2", "phases": 3, "s_mm2": 4, "neutral_mm2": 4, "pe_mm2": 4, "length_m": 18.5, "material": "copper", "insulation": "pvc", "device_kind": "mcb", "in_a": 25, "poles": 4, "breaking_capacity_ka": 6},
+  {"tag": "C3", "phases": 1, "s_mm2": 2.5, "neutral_mm2": 2.5, "pe_mm2": 2.5, "length_m": 41, "material": "copper", "insulation": "pvc", "device_kind": "mcb", "in_a": 16, "poles": 2, "breaking_capacity_ka": 6},
+  {"tag": "C4", "phases": 3, "s_mm2": 16, "pe_mm2": 16, "material": "copper", "insulation": "xlpe", "device_kind": "mccb", "in_a": 63, "poles": 3}
+ ],
+ "equipment": [
+  {"description": "Gabinete metálico IP 55 para TS-1", "unit": "un", "quantity": 1, "discipline": "low voltage"}
+ ]
+}

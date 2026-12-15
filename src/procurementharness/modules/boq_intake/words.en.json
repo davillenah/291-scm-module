@@ -1,0 +1,37 @@
+{
+ "header": "| Item | Description | Unit | Quantity | Basis of the count |",
+ "cable": "{material} cable, {insulation} insulation, {n} × {s} mm²",
+ "device": "{kind} protective device",
+ "unspecified": "unspecified",
+ "materials": {
+  "copper": "Copper",
+  "aluminium": "Aluminium"
+ },
+ "basis_cable": "sum of lengths {net} m + {pct} % ({tags})",
+ "basis_device": "one per circuit ({tags})",
+ "basis_equipment": "counted by the {discipline} discipline",
+ "round_up": {
+  "true": "and each length is rounded up to the next whole metre",
+  "false": "without rounding"
+ },
+ "matters": {
+  "issues": "Data are missing to complete the bill: {items}.",
+  "lost": "Circuits {tags} have no data of their protection at all and were not counted.",
+  "prices": "The bill is of quantities: it holds no prices or costs, and it is a draft until the procurement lead reviews it."
+ },
+ "poles": "{n} poles",
+ "missing": {
+  "in_a": "rated current unspecified",
+  "poles": "poles unspecified",
+  "breaking_capacity_ka": "breaking capacity unspecified"
+ },
+ "fields": {
+  "material": "cable material missing",
+  "insulation": "cable insulation missing",
+  "length_m": "cable length missing (not counted)",
+  "device_kind": "kind of device missing",
+  "in_a": "rated current missing",
+  "poles": "poles missing",
+  "breaking_capacity_ka": "breaking capacity missing"
+ }
+}

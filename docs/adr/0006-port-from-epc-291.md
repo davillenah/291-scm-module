@@ -10,6 +10,6 @@ project data are never copied. Norm values keep the status `pending review` unti
 ## Origins
 | Module | Source in EPC-291 (`harness/src/engines/` unless stated) | Ported |
 |---|---|---|
-| quantities | procurement/boq | not yet |
+| quantities (`boq-intake`) | procurement/boq (`build.py`), branch `dev` | 2026-12-15: cables by specification with the allowance, one device per circuit, equipment lines; terminals and enclosures not yet |
 | data sheets | procurement/datasheets | not yet |
 | requests for quotation | procurement/rfq | not yet |

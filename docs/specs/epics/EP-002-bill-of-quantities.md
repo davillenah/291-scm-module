@@ -13,7 +13,7 @@ Merge the lists of every discipline into one bill of quantities.
 What belongs to another harness: it is reached only through the communication contract (rule 9).
 
 ## Stories
-- [ ] `boq-intake` module.
+- [x] `boq-intake` module (CHG-001 keeps what is open).
 - [ ] `boq-merge` module.
 
 ## Source in EPC-291
